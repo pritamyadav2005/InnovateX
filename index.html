@@ -1,0 +1,1140 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>InnovateX - Technology Blog</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+     
+
+        .carousel-item {
+            height: 550px;
+        }
+
+        .carousel-item img {
+            width: 100%;
+            height: 550px;
+            object-fit: cover;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.45);
+            border-radius: 15px;
+            padding: 25px;
+            bottom: 50px;
+        }
+
+
+
+        .modal-content {
+            background-color: #ffffff;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            color: white;
+            border-bottom: none;
+            padding: 20px 25px;
+        }
+
+        .modal-title {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .modal-header .btn-close {
+            filter: brightness(0) invert(1);
+        }
+
+        .modal-body {
+            padding: 25px;
+        }
+
+        .modal-body .form-label {
+            font-weight: 600;
+        }
+
+        .modal-body .form-control {
+            height: 48px;
+            border-radius: 8px;
+            border: 1px solid #ced4da;
+        }
+
+        .modal-body .form-control:focus {
+            border-color: #6610f2;
+            box-shadow: 0 0 0 0.2rem rgba(102, 16, 242, 0.15);
+        }
+
+        .modal-footer {
+            background-color: #f8f9fa;
+            border-top: 1px solid #eeeeee;
+        }
+
+
+
+        .card {
+            transition: 0.3s;
+            border: none;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            object-fit: cover;
+        }
+
+
+
+        @media (max-width: 768px) {
+
+            .carousel-item {
+                height: 400px;
+            }
+
+            .carousel-item img {
+                height: 400px;
+            }
+
+            .carousel-caption {
+                bottom: 20px;
+                padding: 15px;
+            }
+
+            .carousel-caption h1 {
+                font-size: 25px;
+            }
+
+            .carousel-caption p {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 576px) {
+
+            .carousel-item {
+                height: 350px;
+            }
+
+            .carousel-item img {
+                height: 350px;
+            }
+
+            .carousel-caption {
+                bottom: 10px;
+                padding: 10px;
+            }
+
+            .carousel-caption h1 {
+                font-size: 20px;
+            }
+
+            .carousel-caption p {
+                font-size: 12px;
+                margin-bottom: 8px;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                InnovateX
+            </a>
+
+
+            <!-- Mobile Menu -->
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarContent"
+                aria-controls="navbarContent"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar Content -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+
+
+                <!-- Navigation Links -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+                    <!-- Home -->
+                    <li class="nav-item">
+
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+
+                    </li>
+
+
+                    <!-- About -->
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+
+                    </li>
+
+
+                    <!-- Topics -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle"
+                            href="#"
+                            role="button"
+                            data-bs-toggle="dropdown">
+
+                            Topics
+
+                        </a>
+
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#technology">
+                                    Technology
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#coding">
+                                    Web Development
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#ai">
+                                    Artificial Intelligence
+                                </a>
+                            </li>
+
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#news">
+                                    Tech News
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <!-- Contact -->
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+
+                    </li>
+
+                </ul>
+
+
+                <!-- Search -->
+                <form class="d-flex flex-column flex-lg-row gap-2">
+
+                    <input class="form-control"
+                        type="search"
+                        placeholder="Search">
+
+                    <button class="btn btn-outline-success"
+                        type="submit">
+
+                        Search
+
+                    </button>
+
+                </form>
+
+
+                <!-- Login & Signup Buttons -->
+                <div class="d-flex flex-column flex-lg-row gap-2 mt-3 mt-lg-0 ms-lg-3">
+
+
+                    <!-- Login -->
+                    <button type="button"
+                        class="btn btn-primary"
+                        data-bs-toggle="modal"
+                        data-bs-target="#loginModal">
+
+                        Login
+
+                    </button>
+
+
+                    <!-- Sign Up -->
+                    <button type="button"
+                        class="btn btn-danger"
+                        data-bs-toggle="modal"
+                        data-bs-target="#signupModal">
+
+                        Sign Up
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+
+    <div class="modal fade"
+        id="loginModal"
+        tabindex="-1"
+        aria-labelledby="loginModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+
+                <!-- Header -->
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="loginModalLabel">
+                        Login to InnovateX
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+
+                <!-- Body -->
+                <div class="modal-body">
+
+                    <form>
+
+
+                        <!-- Email -->
+                        <div class="mb-3">
+
+                            <label for="loginEmail"
+                                class="form-label">
+
+                                Email Address
+
+                            </label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="loginEmail"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+
+                        <!-- Password -->
+                        <div class="mb-3">
+
+                            <label for="loginPassword"
+                                class="form-label">
+
+                                Password
+
+                            </label>
+
+                            <input type="password"
+                                class="form-control"
+                                id="loginPassword"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required>
+
+                        </div>
+
+
+                        <!-- Remember -->
+                        <div class="form-check mb-3">
+
+                            <input class="form-check-input"
+                                type="checkbox"
+                                id="rememberMe">
+
+                            <label class="form-check-label"
+                                for="rememberMe">
+
+                                Remember me
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- Login Button -->
+                        <button type="submit"
+                            class="btn btn-primary w-100">
+
+                            Login
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Footer -->
+                <div class="modal-footer justify-content-center">
+
+                    <span>
+                        Don't have an account?
+                    </span>
+
+                    <button type="button"
+                        class="btn btn-link"
+                        data-bs-target="#signupModal"
+                        data-bs-toggle="modal">
+
+                        Sign Up
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <div class="modal fade"
+        id="signupModal"
+        tabindex="-1"
+        aria-labelledby="signupModalLabel"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+
+                <!-- Header -->
+                <div class="modal-header">
+
+                    <h5 class="modal-title"
+                        id="signupModalLabel">
+
+                        Create InnovateX Account
+
+                    </h5>
+
+                    <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+
+                </div>
+
+
+                <!-- Body -->
+                <div class="modal-body">
+
+                    <form>
+
+
+                        <!-- Full Name -->
+                        <div class="mb-3">
+
+                            <label for="signupName"
+                                class="form-label">
+
+                                Full Name
+
+                            </label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="signupName"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+
+                        </div>
+
+
+                        <!-- Email -->
+                        <div class="mb-3">
+
+                            <label for="signupEmail"
+                                class="form-label">
+
+                                Email Address
+
+                            </label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="signupEmail"
+                                name="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                                required>
+
+                        </div>
+
+
+                        <!-- Password -->
+                        <div class="mb-3">
+
+                            <label for="signupPassword"
+                                class="form-label">
+
+                                Password
+
+                            </label>
+
+                            <input type="password"
+                                class="form-control"
+                                id="signupPassword"
+                                name="password"
+                                placeholder="Create password"
+                                autocomplete="new-password"
+                                required>
+
+                        </div>
+
+
+                        <!-- Confirm Password -->
+                        <div class="mb-3">
+
+                            <label for="confirmPassword"
+                                class="form-label">
+
+                                Confirm Password
+
+                            </label>
+
+                            <input type="password"
+                                class="form-control"
+                                id="confirmPassword"
+                                name="confirm_password"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                                required>
+
+                        </div>
+
+
+                        <!-- Signup Button -->
+                        <button type="submit"
+                            class="btn btn-danger w-100">
+
+                            Create Account
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- Footer -->
+                <div class="modal-footer justify-content-center">
+
+                    <span>
+                        Already have an account?
+                    </span>
+
+                    <button type="button"
+                        class="btn btn-link"
+                        data-bs-target="#loginModal"
+                        data-bs-toggle="modal">
+
+                        Login
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <div id="myCarousel"
+        class="carousel slide carousel-fade"
+        data-bs-ride="carousel">
+
+
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+
+            <button type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide-to="0"
+                class="active">
+            </button>
+
+            <button type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide-to="1">
+            </button>
+
+            <button type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide-to="2">
+            </button>
+
+        </div>
+
+
+        <!-- Slides -->
+        <div class="carousel-inner">
+
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+
+                <img src="image/164091-laptops-news-apple-s-macbook-air-could-be-getting-bigger-in-2023-image1-4ckrvmv5j7.avif"
+                    class="d-block w-100"
+                    alt="Laptop">
+
+                <div class="carousel-caption">
+
+                    <h1 class="fw-bold">
+                        Welcome to InnovateX
+                    </h1>
+
+                    <p>
+                        Technology News, Development and Trends
+                    </p>
+
+                    <div class="d-flex justify-content-center flex-wrap gap-2">
+
+                        <button class="btn btn-danger">
+                            Technology
+                        </button>
+
+                        <button class="btn btn-primary">
+                            Web Development
+                        </button>
+
+                        <button class="btn btn-success">
+                            Tech & Fun
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+
+                <img src="image/image copy 2.png"
+                    class="d-block w-100"
+                    alt="Coding">
+
+                <div class="carousel-caption">
+
+                    <h1 class="fw-bold">
+                        The Best Coding Blog
+                    </h1>
+
+                    <p>
+                        Learn Coding and Modern Technologies
+                    </p>
+
+                    <div class="d-flex justify-content-center flex-wrap gap-2">
+
+                        <button class="btn btn-danger">
+                            Technology
+                        </button>
+
+                        <button class="btn btn-primary">
+                            Web Development
+                        </button>
+
+                        <button class="btn btn-success">
+                            Tech & Fun
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+
+                <img src="image/image copy.png"
+                    class="d-block w-100"
+                    alt="Technology">
+
+                <div class="carousel-caption">
+
+                    <h1 class="fw-bold">
+                        Technology Innovation
+                    </h1>
+
+                    <p>
+                        Explore the Future of Technology
+                    </p>
+
+                    <div class="d-flex justify-content-center flex-wrap gap-2">
+
+                        <button class="btn btn-danger">
+                            Technology
+                        </button>
+
+                        <button class="btn btn-primary">
+                            Web Development
+                        </button>
+
+                        <button class="btn btn-success">
+                            Tech & Fun
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Previous -->
+        <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#myCarousel"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+
+        <!-- Next -->
+        <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#myCarousel"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+
+
+
+
+    <section class="container py-5">
+
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">
+                Latest Technology Articles
+            </h2>
+
+            <p class="text-muted">
+                Learn about technology, coding and development.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- Technology -->
+            <div class="col-12 col-sm-6 col-lg-4"
+                id="technology">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/walkator-klMii3cR9iI-unsplash.jpg"
+                        class="card-img-top"
+                        alt="Technology"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-danger">
+                            Innovation
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Future Technology
+                        </h5>
+
+                        <p class="card-text">
+                            Explore new technologies that will shape
+                            our digital future.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-danger">
+
+                            Read More
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Coding -->
+            <div class="col-12 col-sm-6 col-lg-4"
+                id="coding">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/programming tips.jpg"
+                        class="card-img-top"
+                        alt="Programming"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-warning text-dark">
+                            Coding
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Programming Tips
+                        </h5>
+
+                        <p class="card-text">
+                            Improve your coding skills with useful
+                            programming tips and tricks.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-dark">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI -->
+            <div class="col-12 col-sm-6 col-lg-4"
+                id="ai">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/ai.jpg"
+                        class="card-img-top"
+                        alt="Artificial Intelligence"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-info">
+                            AI
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Artificial Intelligence
+                        </h5>
+
+                        <p class="card-text">
+                            Learn how artificial intelligence is
+                            changing the modern world.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-info">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Web Development -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/web devloment.jpg"
+                        class="card-img-top"
+                        alt="Web Development"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-secondary">
+                            Web Development
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Basic Web Development
+                        </h5>
+
+                        <p class="card-text">
+                            Learn the basics of modern web development
+                            and frontend technologies.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-danger">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Tech News -->
+            <div class="col-12 col-sm-6 col-lg-4"
+                id="news">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/latest tech news.jpg"
+                        class="card-img-top"
+                        alt="Tech News"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-secondary">
+                            Tech News
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Latest Tech News
+                        </h5>
+
+                        <p class="card-text">
+                            Stay updated with the latest technology
+                            news and developments.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-success">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- IT Industry -->
+            <div class="col-12 col-sm-6 col-lg-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="image/it industry.jpg"
+                        class="card-img-top"
+                        alt="IT Industry"
+                        style="height: 350px;">
+
+                    <div class="card-body">
+
+                        <span class="badge bg-secondary">
+                            IT Industry
+                        </span>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Modern IT Industry
+                        </h5>
+
+                        <p class="card-text">
+                            Learn about the modern IT industry,
+                            jobs and technology trends.
+                        </p>
+
+                        <a href="#"
+                            class="btn btn-primary">
+
+                            Explore
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="bg-light py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+
+                <h2 class="fw-bold">
+                    Subscribe to InnovateX
+                </h2>
+
+                <p class="text-muted">
+                    Get the latest technology updates.
+                </p>
+
+            </div>
+
+
+            <div class="row justify-content-center">
+
+                <div class="col-12 col-md-8 col-lg-6">
+
+                    <form class="row g-2">
+
+                        <div class="col-12 col-sm-8">
+
+                            <input type="email"
+                                class="form-control"
+                                placeholder="Enter your email"
+                                required>
+
+                        </div>
+
+
+                        <div class="col-12 col-sm-4">
+
+                            <button type="submit"
+                                class="btn btn-dark w-100">
+
+                                Subscribe
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer class="bg-dark text-white text-center py-4">
+
+        <div class="container">
+
+            <h5 class="fw-bold">
+                InnovateX
+            </h5>
+
+            <p>
+                Technology • Coding • Innovation
+            </p>
+
+            <p class="mb-0">
+                © 2026 InnovateX | All Rights Reserved
+            </p>
+
+            <a href="#"
+                class="text-white">
+
+                Back to top ↑
+
+            </a>
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
